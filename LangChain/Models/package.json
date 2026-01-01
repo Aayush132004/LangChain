@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "@google/genai": "^1.34.0",
+    "@langchain/core": "^1.1.8",
+    "@langchain/google-genai": "^2.1.3",
+    "dotenv": "^17.2.3",
+    "langchain": "^1.2.3"
+  },
+  "name": "models",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "1_chatmodel_gemini.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}

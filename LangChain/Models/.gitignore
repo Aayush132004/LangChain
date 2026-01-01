@@ -1,0 +1,60 @@
+# ------------------------
+# Node.js
+# ------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ------------------------
+# Environment variables
+# ------------------------
+.env
+.env.local
+.env.development
+.env.production
+
+# ------------------------
+# API keys / secrets
+# ------------------------
+*.pem
+*.key
+secrets/
+config/secrets.json
+
+# ------------------------
+# Data / embeddings / vectors
+# ------------------------
+data/
+datasets/
+embeddings/
+vectors/
+vector_store/
+chroma/
+faiss_index/
+qdrant_data/
+
+# ------------------------
+# LangChain / GenAI outputs
+# ------------------------
+outputs/
+logs/
+cache/
+.tmp/
+
+# ------------------------
+# Build artifacts
+# ------------------------
+dist/
+build/
+.out/
+.next/
+
+# ------------------------
+# OS / Editor noise
+# ------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
